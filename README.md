@@ -1,16 +1,21 @@
 # M2_Info
-Fichiers de TP du master 2 Informatique Toulon 2026-27
+Cours et TP du master 2 Informatique, Toulon 2026-27
 
-| Dossier | Contenu |
+| Cours | Contenu |
 |---|---|
-| `DRI/tp-xml` | XML, DTD et XSLT |
+| `DRI` | Données et Recherche d'Information : XML, recherche d'information, ELK, LLM, RAG |
 | `DeepLearning` | TP 1 à 3 |
 | `IA_Symbolique` | Logique propositionnelle (Java) |
-| `tp-elk` | OpenSearch |
-| `tp-information-retrieval-with-llm` | Recherche d'information classique et sémantique |
-| `tp-initiation-llm` | Initiation aux LLM |
-| `tp-fine-tuning` | Fine-tuning |
-| `tp-rag` | RAG et mini-projet |
 
-Les jeux de données, modèles entraînés et environnements virtuels ne sont pas versionnés.
-Ceux des TP LLM et ELK se trouvent dans les [dépôts d'origine](https://github.com/DamienPhan?tab=repositories).
+## Organisation
+- Un dossier par cours, un sous-dossier par TP : `Cours/TP1`, `Cours/TP2`...
+- Un seul venv par cours, dans `Cours/.venv`, décrit par `Cours/requirements.txt`
+
+```bash
+cd DeepLearning
+python3 -m venv .venv            # une seule fois
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Les données, modèles et venvs restent en local.
