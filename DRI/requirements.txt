@@ -1,8 +1,0 @@
-# Environnement commun aux TP de DRI exécutés en local (XML, recherche d'information, ELK)
-# Les TP LLM (TP4 à TP6) tournent sur Google Colab et installent eux-mêmes leurs dépendances
-numpy
-pandas
-matplotlib
-opensearch-py
-jupyterlab
-ipykernel

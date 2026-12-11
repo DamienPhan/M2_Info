@@ -1,3 +1,0 @@
-# Environnement commun à tous les TP d'IA connexionniste
-numpy==2.5.4
-matplotlib==3.11.2

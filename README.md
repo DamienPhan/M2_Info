@@ -11,13 +11,13 @@ Cours et TP du master 2 Informatique, Toulon 2026-27
 
 ## Organisation
 - Un dossier par cours, un sous-dossier par TP : `Cours/TP1`, `Cours/TP2`...
-- Un seul venv par cours, dans `Cours/.venv`, décrit par `Cours/requirements.txt`
+- Un seul venv pour tous les cours, dans `.venv`, décrit par `requirements.txt`
+- Les TP LLM de DRI tournent sur Google Colab et installent eux-mêmes leurs dépendances
 
 ```bash
-cd DeepLearning
 python3 -m venv .venv            # une seule fois
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Les données, modèles et venvs restent en local.
+Les données, les modèles et le venv restent en local.
