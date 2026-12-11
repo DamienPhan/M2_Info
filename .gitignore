@@ -22,3 +22,41 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Python
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Java
+target/
+out/
+
+# Données et modèles (trop lourds pour git)
+data/
+data_bbc_news/
+runs/
+jena_climate_*.csv
+*.pt
+*.pth
+*.npy
+*.npz
+*.ckpt
+
+# Système
+.DS_Store
+__MACOSX/
+*:Zone.Identifier
+
+# Liens et jeux de données locaux
+DeepLearning/TP2/Vehicles_Detection*
+DeepLearning/TP3/*.csv

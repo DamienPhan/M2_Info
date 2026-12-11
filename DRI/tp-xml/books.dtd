@@ -1,0 +1,35 @@
+<!-- Definition d'un element Author qui contient des caracteres "parsables" -->
+<!ELEMENT Author ( #PCDATA ) >
+
+<!-- Definition d'un element BookList qui contient un element Books et un element Categories -->
+<!ELEMENT BookList ( Books, Categories ) >
+
+<!-- Definition d'un element BookList qui contient un ou plusieurs elements Item -->
+<!ELEMENT Books ( Item+ ) >
+
+<!ELEMENT Categories ( #PCDATA | Category )* >
+<!ATTLIST Categories desc CDATA #REQUIRED > <!-- Remarquer la definition d'un attribut -->
+
+<!ELEMENT Category EMPTY >
+ <!-- Remarquer la définition de plusieurs attributs -->
+<!-- IMPORTANT remarquer la definition d'un ID (valeur unique dans le document)--> 
+<!ATTLIST Category code ID #REQUIRED > 
+<!ATTLIST Category desc NMTOKEN #REQUIRED >
+<!ATTLIST Category note CDATA #IMPLIED >
+
+<!ELEMENT Item ( Author | Price | Publisher | Quantity | Title )* >
+
+<!-- Remarquer la definition d'une liste d'attributs -->
+<!-- IMPORTANT remarquer la definition d'un IDREF (doit prendre la valeur d'un ID)--> 
+<!ATTLIST Item                             
+        cat IDREF #REQUIRED     
+        tax NMTOKEN #IMPLIED >   
+
+<!ELEMENT Price ( #PCDATA ) >
+
+<!ELEMENT Publisher ( #PCDATA ) >
+
+<!ELEMENT Quantity ( #PCDATA ) >
+
+<!ELEMENT Title ( #PCDATA ) >
+
